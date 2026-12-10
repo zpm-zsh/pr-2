@@ -11,4 +11,9 @@ PR_2_SYMBOL='»'
 run_hooks
 assert_match '»' "$(plain "$pr_2")" 'PR_2_SYMBOL set after load is used'
 
+PR_2_SYMBOL='%'
+run_hooks
+assert_match '%' "$(plain "$pr_2")" 'a literal % in the symbol is shown'
+assert_eq 0 "$(plain "$pr_2" | grep -c '%{')" 'a literal % does not open a prompt escape'
+
 harness_finish

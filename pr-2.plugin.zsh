@@ -12,7 +12,7 @@ fi
 typeset -g pr_2=''
 
 function _pr_2_prompt() {
-  pr_2="%{${c[green]}${c[bold]}%}%_$PR_2_SYMBOL%{${c[reset]}%}"
+  pr_2="%{${c[green]}${c[bold]}%}%_${PR_2_SYMBOL//\%/%%}%{${c[reset]}%}"
 }
 
 autoload -Uz add-zsh-hook

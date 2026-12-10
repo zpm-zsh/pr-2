@@ -8,6 +8,14 @@ Plugin will create a global variable that can be displayed in prompts.
 PROMPT2='$pr_2 ...REST OF PROMPT'
 ```
 
+## Settings
+
+Set these before the prompt is drawn; they are read on every prompt.
+
+| Variable | Default | Description |
+|---|---|---|
+| `PR_2_SYMBOL` | `>` | Symbol shown after the name of the open construct |
+
 ## Prerequisites
 
 #### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors).

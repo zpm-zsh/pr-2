@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-2",
+  "name": "Secondary prompt",
+  "description": "Marker for the continuation prompt (PROMPT2); %_ shows the open construct.",
+  "target": "PROMPT2",
+  "variable": "pr_2",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ],
+    "commands": []
+  },
+  "settings": {
+    "PR_2_SYMBOL": {
+      "type": "string",
+      "default": ">",
+      "description": "Symbol shown after the name of the open construct."
+    }
+  },
+  "variants": [
+    {
+      "id": "default",
+      "description": "Continuation line inside an open construct.",
+      "sample": [
+        {
+          "text": "for",
+          "style": [
+            "green",
+            "bold"
+          ]
+        },
+        {
+          "text": "{PR_2_SYMBOL}",
+          "style": [
+            "green",
+            "bold"
+          ]
+        }
+      ]
+    }
+  ]
+}
